@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市的弧度"
+  short_description: "用 39 镜与原创配乐《穹》，制作家乡的双语互动分镜和 4K 短片"
+  default_prompt: "用 $city-arc-film 先检查安徽 39 镜样例，再用我提供的家乡照片和口号做一份 20 秒中文互动分镜。保持原有弧线和切点，列出尚缺的镜头。"

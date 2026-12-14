@@ -1,0 +1,492 @@
+{
+  "sync": "qiong",
+  "title": "安徽的弧度",
+  "title_en": "The Arc of Anhui",
+  "place": "安徽",
+  "fps": 25,
+  "end_frame": 500,
+  "artwork": "AI 概念画面。文物、建筑和科研装置为视觉示意。英文为工作译名。片尾图已做超分处理。",
+  "shots": [
+    {
+      "start": 0,
+      "zh": "黄山日出",
+      "en": "Huangshan Sunrise",
+      "plate": "plates/01.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "dawn",
+      "note": "日光在云沿正中亮起，山峰仍藏在暗处。",
+      "source": "https://www.forestry.gov.cn/c/www/dfdt/596061.jhtml"
+    },
+    {
+      "start": 32,
+      "zh": "黄山松",
+      "en": "Huangshan Pine",
+      "plate": "plates/02.jpg",
+      "role": "scene",
+      "ink": "dark",
+      "motion": "mist",
+      "note": "光漫过云海，松枝从左向右探出去。",
+      "source": "https://www.forestry.gov.cn/c/www/dfdt/596061.jhtml"
+    },
+    {
+      "start": 58,
+      "zh": "新安江",
+      "en": "Xin’an River",
+      "plate": "plates/03.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "river",
+      "note": "俯拍江湾。一叶小舟擦过明黄的油菜花田。",
+      "source": "https://ah.people.com.cn/n2/2021/1229/c402120-35074089.html"
+    },
+    {
+      "start": 84,
+      "zh": "徽州黛瓦",
+      "en": "Huizhou Roof Tiles",
+      "plate": "plates/04.jpg",
+      "role": "scene",
+      "ink": "dark",
+      "motion": "rain",
+      "note": "硬切到屋面，成排小青瓦一直铺到天边。",
+      "source": "https://www.anhuitravel.com.tw/Anhui_Impression/culture_03.aspx"
+    },
+    {
+      "start": 95,
+      "zh": "徽州黛瓦",
+      "en": "Huizhou Roof Tiles",
+      "plate": "plates/26.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "rain",
+      "camera": [
+        -13,
+        1.081,
+        1.114,
+        0.55
+      ],
+      "note": "沿着屋檐推进到一滴水，露出瓦当的花纹。",
+      "source": "https://www.anhuitravel.com.tw/Anhui_Impression/culture_03.aspx"
+    },
+    {
+      "start": 101,
+      "zh": "徽州黛瓦",
+      "en": "Huizhou Roof Tiles",
+      "plate": "plates/27.png",
+      "role": "detail",
+      "ink": "dark",
+      "motion": "jade",
+      "camera": [
+        -12,
+        1.112,
+        1.128,
+        0.59
+      ],
+      "note": "斜阳点亮瓦口的回纹，硬切到玉龙的圆边。",
+      "source": "https://www.anhuitravel.com.tw/Anhui_Impression/culture_03.aspx"
+    },
+    {
+      "start": 107,
+      "zh": "凌家滩玉龙",
+      "en": "Lingjiatan Jade Dragon",
+      "plate": "plates/05.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "jade",
+      "note": "一束侧光照过玉面，龙首与龙尾在弧顶相接。",
+      "source": "https://www.dpm.org.cn/classify_detail/368354.html"
+    },
+    {
+      "start": 120,
+      "zh": "铸客大鼎",
+      "en": "Zhuke Bronze Ding",
+      "plate": "plates/06.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "bronze",
+      "note": "玉白转成铜绿，光从鼎颈的鸟首纹上滑过。",
+      "source": "https://app.xinhuanet.com/news/article.html?articleId=2026052651e3a7f75e5d49a3a4755dddbab5a91b"
+    },
+    {
+      "start": 135,
+      "zh": "凤阳花鼓",
+      "en": "Fengyang Flower Drum",
+      "plate": "plates/09.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "drum",
+      "note": "青铜器的圆边切到绷紧的鼓皮，微尘被鼓面震起。",
+      "source": "https://www.ihchina.cn/art/detail/id/13651.html"
+    },
+    {
+      "start": 148,
+      "zh": "淮河花鼓灯",
+      "en": "Huagudeng Dance",
+      "plate": "plates/10.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "fan",
+      "note": "折扇抖开，红绸细褶一道道吃进光。",
+      "source": "https://ah.people.com.cn/n2/2026/0515/c227131-41581247.html"
+    },
+    {
+      "start": 162,
+      "zh": "黄梅戏凤冠",
+      "en": "Huangmei Opera Crown",
+      "plate": "plates/11.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "pearls",
+      "note": "扇缘变成珠边，冠上的蓝凤向右一闪。",
+      "source": "https://ah.people.com.cn/n2/2024/1206/c227142-41066700.html"
+    },
+    {
+      "start": 177,
+      "zh": "歙县鱼灯",
+      "en": "Shexian Fish Lantern",
+      "plate": "plates/12.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "lantern",
+      "note": "珠光落进鱼眼，红鳞后面亮出一根根竹篾。",
+      "source": "https://ah.people.com.cn/n2/2026/0730/c374164-41654962.html"
+    },
+    {
+      "start": 190,
+      "zh": "阜阳剪纸",
+      "en": "Fuyang Paper-Cutting",
+      "plate": "plates/07.jpg",
+      "role": "scene",
+      "ink": "dark",
+      "motion": "paper-match",
+      "note": "红纸迎光展开，花叶间跑出一匹向右的马。",
+      "source": "https://www.ihchina.cn/project_details/13948.html"
+    },
+    {
+      "start": 204,
+      "zh": "界首彩陶",
+      "en": "Jieshou Painted Pottery",
+      "plate": "plates/08.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "clay-match",
+      "note": "同一匹马落到赭色陶肩上，背上多了一位戏中人。",
+      "source": "https://www.ihchina.cn/art/detail/id/14262.html"
+    },
+    {
+      "start": 219,
+      "zh": "万安罗盘",
+      "en": "Wan’an Compass",
+      "plate": "plates/13.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "compass",
+      "note": "陶盘的圆边换成罗盘刻度，盘面转过一格。",
+      "source": "https://www.ihchina.cn/project_details/14356/"
+    },
+    {
+      "start": 227,
+      "zh": "泾县宣纸",
+      "en": "Jing County Xuan Paper",
+      "plate": "plates/14.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "paper",
+      "note": "圆盘的层线变成纸层，最薄的一页被风掀起。",
+      "source": "https://paper.people.com.cn/rmrb/pc/content/202503/26/content_30064240.html"
+    },
+    {
+      "start": 237,
+      "zh": "歙县徽墨",
+      "en": "Huizhou Inkstick",
+      "plate": "plates/15.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "ink",
+      "note": "一刀由白转墨黑。金线在墨锭上勾出黄山。",
+      "source": "https://www.xinhuanet.com/politics/2016-10/08/c_129312969.htm"
+    },
+    {
+      "start": 245,
+      "zh": "芜湖铁画",
+      "en": "Wuhu Iron Painting",
+      "plate": "plates/16.jpg",
+      "role": "scene",
+      "ink": "dark",
+      "motion": "iron",
+      "note": "金色松针切到黑铁。光一转，墙上多了一层松影。",
+      "source": "https://paper.people.com.cn/rmrbhwb/pad/content/202506/12/content_30078568.html"
+    },
+    {
+      "start": 256,
+      "zh": "芜湖单轨",
+      "en": "Wuhu Monorail",
+      "plate": "plates/17.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "rail",
+      "note": "铁画圆边换成轨道，蓝白车厢向右过弯。",
+      "source": "https://www.wuhurailtransit.com/1hx/list.aspx?lcid=9"
+    },
+    {
+      "start": 268,
+      "zh": "合肥大剧院",
+      "en": "Hefei Grand Theatre",
+      "plate": "plates/18.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "theatre",
+      "note": "车顶切到天鹅湖畔的银色叠顶，窗内亮灯。"
+    },
+    {
+      "start": 276,
+      "zh": "合肥大剧院",
+      "en": "Hefei Grand Theatre",
+      "plate": "plates/28.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "theatre",
+      "camera": [
+        27,
+        1.056,
+        1.04,
+        0.66
+      ],
+      "note": "屋顶拉远，多露一层灯光和金属搭接。"
+    },
+    {
+      "start": 286,
+      "zh": "东方超环",
+      "en": "EAST Tokamak",
+      "plate": "plates/19.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "coil",
+      "note": "银色屋面接上环形管线，一束暖光扫过铜色细节。",
+      "source": "https://ipp.cas.cn/dakexuegongcheng/east/"
+    },
+    {
+      "start": 294,
+      "zh": "东方超环",
+      "en": "EAST Tokamak",
+      "plate": "plates/29.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "coil",
+      "camera": [
+        31,
+        1.07,
+        1.052,
+        0.75
+      ],
+      "note": "接近内圈，螺栓和铜线映出蓝光。",
+      "source": "https://ipp.cas.cn/dakexuegongcheng/east/"
+    },
+    {
+      "start": 302,
+      "zh": "怀远石榴",
+      "en": "Huaiyuan Pomegranate",
+      "plate": "plates/30.png",
+      "role": "detail",
+      "ink": "dark",
+      "motion": "jewel",
+      "note": "先看红色果皮上的水珠，下一刀露出果籽。",
+      "source": "https://www.ahhy.gov.cn/xwzx/bmdt/81262284.html"
+    },
+    {
+      "start": 313,
+      "zh": "怀远石榴",
+      "en": "Huaiyuan Pomegranate",
+      "plate": "plates/20.jpg",
+      "role": "scene",
+      "ink": "dark",
+      "motion": "jewel",
+      "note": "划开果皮，露出紧挨着的红籽和白膜。",
+      "source": "https://www.ahhy.gov.cn/xwzx/bmdt/81262284.html"
+    },
+    {
+      "start": 320,
+      "zh": "砀山酥梨",
+      "en": "Dangshan Crisp Pear",
+      "plate": "plates/21.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "drop",
+      "note": "果籽接到梨皮上的露珠，一颗水珠滑下来。",
+      "source": "https://www.forestry.gov.cn/lyj/1/dfdt/20260929/690215.html"
+    },
+    {
+      "start": 326,
+      "zh": "砀山酥梨",
+      "en": "Dangshan Crisp Pear",
+      "plate": "plates/31.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "paper",
+      "note": "切入酥梨横剖面，让亮边接回叶脉。",
+      "source": "https://www.forestry.gov.cn/lyj/1/dfdt/20260929/690215.html"
+    },
+    {
+      "start": 334,
+      "zh": "六安瓜片",
+      "en": "Lu’an Guapian Tea",
+      "plate": "plates/32.png",
+      "role": "detail",
+      "ink": "dark",
+      "motion": "bronze",
+      "note": "从一片鲜叶看叶脉，紧接炒制后的片茶。",
+      "source": "https://www.yuan.gov.cn/zwzx/ztzl/lagpxmy/lagpjggy/hbjs/index.html"
+    },
+    {
+      "start": 342,
+      "zh": "六安瓜片",
+      "en": "Lu’an Guapian Tea",
+      "plate": "plates/22.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "tea",
+      "note": "鲜叶的叶脉切到炒好的片茶，竹匾里几片茶叶翻起。",
+      "source": "https://www.yuan.gov.cn/zwzx/ztzl/lagpxmy/lagpjggy/hbjs/index.html"
+    },
+    {
+      "start": 349,
+      "zh": "六安瓜片",
+      "en": "Lu’an Guapian Tea",
+      "plate": "plates/33.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "ink",
+      "note": "茶汤中的一片茶叶转向杯沿。",
+      "source": "https://www.yuan.gov.cn/zwzx/ztzl/lagpxmy/lagpjggy/hbjs/index.html"
+    },
+    {
+      "start": 357,
+      "zh": "黄山烧饼",
+      "en": "Huangshan Shaobing",
+      "plate": "plates/34.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "pastry",
+      "camera": [
+        14,
+        1.046,
+        1.026,
+        0.43
+      ],
+      "note": "凸起的芝麻接住杯口余光。",
+      "source": "https://www.cqn.com.cn/ms/content/2025-07/08/content_9113553.htm"
+    },
+    {
+      "start": 363,
+      "zh": "黄山烧饼",
+      "en": "Huangshan Shaobing",
+      "plate": "plates/35.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "bronze",
+      "camera": [
+        14,
+        1.046,
+        1.026,
+        0.43
+      ],
+      "note": "切近烘开的酥皮，下一拍露出馅心。",
+      "source": "https://www.cqn.com.cn/ms/content/2025-07/08/content_9113553.htm"
+    },
+    {
+      "start": 370,
+      "zh": "黄山烧饼",
+      "en": "Huangshan Shaobing",
+      "plate": "plates/23.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "pastry",
+      "note": "一层酥壳裂开，露出深色的梅干菜馅。",
+      "source": "https://www.cqn.com.cn/ms/content/2025-07/08/content_9113553.htm"
+    },
+    {
+      "start": 377,
+      "zh": "淮南牛肉汤",
+      "en": "Huainan Beef Soup",
+      "plate": "plates/36.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "bronze",
+      "camera": [
+        14,
+        1.046,
+        1.026,
+        0.43
+      ],
+      "note": "碗里先露千张丝，接上烧饼的层次。",
+      "source": "https://www.huainan.gov.cn/zwgk/jrhn/1260423394.html"
+    },
+    {
+      "start": 384,
+      "zh": "淮南牛肉汤",
+      "en": "Huainan Beef Soup",
+      "plate": "plates/37.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "jade",
+      "camera": [
+        14,
+        1.046,
+        1.026,
+        0.43
+      ],
+      "note": "补一刀牛肉薄片和葱花。",
+      "source": "https://www.huainan.gov.cn/zwgk/jrhn/1260423394.html"
+    },
+    {
+      "start": 390,
+      "zh": "淮南牛肉汤",
+      "en": "Huainan Beef Soup",
+      "plate": "plates/38.png",
+      "role": "detail",
+      "ink": "light",
+      "motion": "soup",
+      "camera": [
+        14,
+        1.046,
+        1.026,
+        0.43
+      ],
+      "note": "蓝釉碗边升起热气。",
+      "source": "https://www.huainan.gov.cn/zwgk/jrhn/1260423394.html"
+    },
+    {
+      "start": 395,
+      "zh": "淮南牛肉汤",
+      "en": "Huainan Beef Soup",
+      "plate": "plates/24.jpg",
+      "role": "scene",
+      "ink": "light",
+      "motion": "soup",
+      "note": "汤汽从蓝釉碗沿升起，重现开头那道晨光。",
+      "source": "https://www.huainan.gov.cn/zwgk/jrhn/1260423394.html"
+    },
+    {
+      "start": 400,
+      "zh": "黄山迎客松",
+      "en": "Huangshan Greeting Pine",
+      "plate": "plates/25.jpg",
+      "role": "hero",
+      "ink": "dark",
+      "motion": "sunrise",
+      "note": "汤汽切到云海，横展的长枝点明黄山迎客松。",
+      "source": "https://www.forestry.gov.cn/c/www/dfdt/596061.jhtml"
+    },
+    {
+      "start": 433,
+      "zh": "皖美如画·迎客天下",
+      "en": "Picturesque Anhui Welcomes the World",
+      "plate": "plates/25.jpg",
+      "role": "tagline",
+      "ink": "dark",
+      "motion": "sunrise",
+      "note": "镜头退开，保留整枝迎客松。口号落在阳光上方。",
+      "source": "https://www.forestry.gov.cn/c/www/dfdt/596061.jhtml"
+    }
+  ]
+}
